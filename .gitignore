@@ -1,0 +1,30 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local SQLite databases
+data/*.db
+data/veridex.db
+data/test_veridex.db
+
+# Large dataset files (dynamically downloaded by training script)
+data/fake_or_real_news.csv
+
+# IDE and Editor configs
+.vscode/
+.idea/
+.project
+.pydevproject
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
